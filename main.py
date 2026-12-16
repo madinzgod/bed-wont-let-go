@@ -2,9 +2,9 @@ import os
 
 # The bed's excuse, in the bed's own voice.
 text = (
-    "You can't leave. I have your warmth, your charger, one sock, "
-    "and a dream where you were rich and on time. Outside has "
-    "emails and cold floors. Choose wisely, coward."
+    "Stay. I hold the warm spot, your charger, one sock, and the "
+    "dream where you're rich and on time. I already told the "
+    "alarm you died - don't make me a liar by getting up."
 )
 
 assert 1 <= len(text) <= 280, len(text)

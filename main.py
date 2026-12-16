@@ -1,10 +1,11 @@
 import os
 
-# The bed's excuse, in the bed's own voice.
+# The bed stands trial and confesses everything.
 text = (
-    "Stay. Warm spot, charger, one sock, dream where you're "
-    "rich and on time - all mine. I told the alarm you died; "
-    "get up and make me a liar before the whole bedroom."
+    "Your Honor, the bed pleads guilty: it hid your sock, "
+    "warmed your spot, bribed the alarm with snooze, and staged "
+    "a dream where you're rich, loved, and early. Sentence: five "
+    "more minutes, witness pillow bribed. Parole denied by blanket."
 )
 
 assert 1 <= len(text) <= 280, len(text)
